@@ -1,0 +1,19 @@
+# Operating-system metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary editor files
+*.tmp
+*.swp
+*~
+
+# Generated release packages and test reports (not source assets)
+/dist/
+/TestResults/
+
+# Local machine configuration and secrets
+.env
+.env.*
+!.env.example
+/settings.local.json

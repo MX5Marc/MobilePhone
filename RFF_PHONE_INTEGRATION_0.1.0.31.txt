@@ -1,0 +1,12 @@
+RFF 1.3.2.2 / Mobile Phone 0.1.0.31 / Pasture Welfare 1.3.0.9
+
+Advisor role swap:
+Maya Santos is the shared Livestock Welfare & Business Advisor in RFF and Pasture Welfare. Her name, current portrait, default business conversation, pasture greetings and RFF Consult Maya button agree.
+Carys Morgan is the Land & Tenancy Advisor. She retains her original name and portrait, with land records, renewal and tenancy-terms conversations.
+James Whitmore, Gareth Evans and Graham Whitmore are unchanged.
+
+Use these three matching packages together on server and clients. Phone service IDs now use the correct person identities; Maya's two services group into one contact. Existing financial state, permissions and delivery history remain unchanged. Old received messages retain their historical sender text.
+
+Validation passed: GIANTS LuaLS on all three mods; RFF/Phone Lua compilation and XML/translation checks; actual PW and RFF shared-contact registration; five unique contacts, own-advisor call routing, Maya business and pasture greeting/portrait, Carys land introduction; farm isolation, financial manager decisions, offline delivery, persistence/deduplication and recovery; driving, opening-month decisions and PDA regression fixtures. ZIP layout, declared sources, portrait copies/alpha and installed hashes checked.
+
+Live checks still required: load all three matching mods; confirm five contacts, Maya's two service choices, Carys's land conversation and portraits; open PW advisor directly and RFF Consult Maya; verify on hosted/dedicated server with different farms. Automated checks do not prove game rendering or live multiplayer.

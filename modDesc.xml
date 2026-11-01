@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="106">
+    <author>Derwen Modding</author>
+    <version>0.2.0.3</version>
+    <title>
+        <en>Derwen Mobile Phone</en>
+    </title>
+    <description>
+        <en><![CDATA[Photoreal old-school in-game mobile phone inbox for notifications from compatible mods, with illuminated LCD and mouse controls.]]></en>
+    </description>
+    <iconFilename>icon.dds</iconFilename>
+    <multiplayer supported="true"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/events/DerwenPhoneNetworkEvents.lua" />
+        <sourceFile filename="scripts/DerwenMobilePhone.lua" />
+        <sourceFile filename="scripts/IncomingCalls.lua" />
+    </extraSourceFiles>
+
+    <l10n>
+        <text name="input_DMP_CONTACTS"><en>Phone contacts</en></text>
+        <text name="input_DMP_CALL"><en>Call selected advisor</en></text>
+        <text name="input_DMP_TOGGLE_PHONE"><en>Open / close mobile phone</en></text>
+        <text name="input_DMP_PREVIOUS"><en>Previous phone message</en></text>
+        <text name="input_DMP_NEXT"><en>Next phone message</en></text>
+        <text name="input_DMP_SCROLL_UP"><en>Scroll phone message up</en></text>
+        <text name="input_DMP_SCROLL_DOWN"><en>Scroll phone message down</en></text>
+        <text name="input_DMP_DELETE"><en>Delete phone message</en></text>
+    </l10n>
+
+    <actions>
+        <action name="DMP_CONTACTS" category="PLAYER" axisType="HALF"/>
+        <action name="DMP_CALL" category="PLAYER" axisType="HALF"/>
+        <action name="DMP_TOGGLE_PHONE" category="PLAYER" axisType="HALF" />
+        <action name="DMP_PREVIOUS" category="PLAYER" axisType="HALF" />
+        <action name="DMP_NEXT" category="PLAYER" axisType="HALF" />
+        <action name="DMP_SCROLL_UP" category="PLAYER" axisType="HALF" />
+        <action name="DMP_SCROLL_DOWN" category="PLAYER" axisType="HALF" />
+        <action name="DMP_DELETE" category="PLAYER" axisType="HALF" />
+    </actions>
+
+    <inputBinding>
+        <actionBinding action="DMP_CONTACTS"><binding device="KB_MOUSE_DEFAULT" input="KEY_c"/></actionBinding>
+        <actionBinding action="DMP_CALL"><binding device="KB_MOUSE_DEFAULT" input="KEY_return"/></actionBinding>
+        <actionBinding action="DMP_TOGGLE_PHONE">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_p" />
+        </actionBinding>
+        <actionBinding action="DMP_PREVIOUS">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_left" />
+        </actionBinding>
+        <actionBinding action="DMP_NEXT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_right" />
+        </actionBinding>
+        <actionBinding action="DMP_SCROLL_UP">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_up" />
+        </actionBinding>
+        <actionBinding action="DMP_SCROLL_DOWN">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_down" />
+        </actionBinding>
+        <actionBinding action="DMP_DELETE">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_delete" />
+        </actionBinding>
+    </inputBinding>
+</modDesc>

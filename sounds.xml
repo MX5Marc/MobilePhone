@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sounds>
+    <messageAlert file="sounds/messageAlert.ogg" supportsReverb="false">
+        <volume indoor="0.72" outdoor="0.72" />
+        <pitch indoor="1.0" outdoor="1.0" />
+        <lowpassGain indoor="1.0" outdoor="1.0" />
+    </messageAlert>
+    <ringback file="sounds/ringback.wav" supportsReverb="false">
+        <volume indoor="0.45" outdoor="0.45" />
+        <pitch indoor="1.0" outdoor="1.0" />
+    </ringback>
+<ringtone1 file="sounds/ringtone1.wav" supportsReverb="false"><volume indoor="1" outdoor="1" /><pitch indoor="1" outdoor="1" /></ringtone1><ringtone2 file="sounds/ringtone2.wav" supportsReverb="false"><volume indoor="1" outdoor="1" /><pitch indoor="1" outdoor="1" /></ringtone2><ringtone3 file="sounds/ringtone3.wav" supportsReverb="false"><volume indoor="1" outdoor="1" /><pitch indoor="1" outdoor="1" /></ringtone3></sounds>
