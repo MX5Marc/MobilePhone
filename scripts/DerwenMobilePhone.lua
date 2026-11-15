@@ -7,11 +7,11 @@ DerwenMobilePhone.ALERT_COOLDOWN_MS = 1250
 DerwenMobilePhone.VERSION = "0.2.0.3"
 DerwenMobilePhone.API_VERSION = 6
 DerwenMobilePhone.ADVISORS={
- ["derwen.mayaSantos"]={name="Maya Santos",role="Livestock Welfare & Business Advisor",portrait="mayaSantos"},
- ["derwen.jamesWhitmore"]={name="James Whitmore",role="Agricultural Finance Broker",portrait="jamesWhitmore"},
- ["derwen.carysMorgan"]={name="Carys Morgan",role="Land & Tenancy Advisor",portrait="carysMorgan"},
- ["derwen.garethEvans"]={name="Gareth Evans",role="Farm Insurance Advisor",portrait="garethEvans"},
- ["derwen.grahamMillner"]={name="Graham Whitmore",role="Machinery & Dealership Advisor",portrait="grahamMillner"}}
+ ["derwen.mayaSantos"]={name="Maya Santos",role="Livestock Welfare & Business Advisor"},
+ ["derwen.jamesWhitmore"]={name="James Bennett",role="Agricultural Finance Broker"},
+ ["derwen.carysMorgan"]={name="Carys Morgan",role="Land & Tenancy Advisor"},
+ ["derwen.garethEvans"]={name="Gareth Evans",role="Farm Insurance Advisor"},
+ ["derwen.grahamMillner"]={name="Graham Whitmore",role="Machinery & Dealership Advisor"}}
 
 DerwenMobilePhone.TEXT_SIZES = {
     {label = "NORMAL", size = 8.8, lineHeight = 17, actionLines = 4, plainLines = 5},
@@ -865,7 +865,7 @@ function DerwenMobilePhone:installPublicAPI()
     api.getAdvisor = function(a,b)
         local id=a==api and b or a
         local advisor=DerwenMobilePhone.ADVISORS[id]
-        if advisor then return {id=id,name=advisor.name,role=advisor.role,portrait=phone.modDirectory.."gui/advisors/"..advisor.portrait..".dds"} end
+        if advisor then return {id=id,name=advisor.name,role=advisor.role} end
     end
     self.publicAPI = api
     g_currentMission.derwenPhoneAPI = api
@@ -881,7 +881,8 @@ function DerwenMobilePhone:registerContact(id, entry)
     local name,role=cleanText(entry.name,id),cleanText(entry.role,"Advisor")
     local advisor=DerwenMobilePhone.ADVISORS[personId]
     if advisor then name=advisor.name;role=advisor.role end
-    local portrait=advisor and (self.modDirectory.."gui/advisors/"..advisor.portrait..".dds") or entry.portrait
+    local portrait
+    if not advisor then portrait=entry.portrait end
     self.contactServices[id]={id=id,personId=personId,name=name,role=role,portrait=portrait,
         serviceName=entry.serviceName or ((id=="derwen.mayaSantos.pastures" or id=="derwen.carysMorgan.pastures") and "Pasture welfare") or role,onCall=entry.onCall}
     self:rebuildContact(personId)
@@ -2758,10 +2759,10 @@ function DerwenMobilePhone:renderPhone()
         local entry=self:getAdvisorForCall(self.incomingCall.row.advisor)
         setTextAlignment(RenderText.ALIGN_CENTER)
         renderText(lx(256),ly(365),font(10),'INCOMING CALL')
-        self:drawContactPortrait(entry,lx(151),ly(497),lx(207)-lx(151),ly(386)-ly(497))
-        setTextAlignment(RenderText.ALIGN_LEFT)
-        renderText(lx(217),ly(418),font(9),fitTextToWidth(entry.name,font(9),lx(362)-lx(217)))
-        setTextAlignment(RenderText.ALIGN_CENTER)
+        renderText(lx(256),ly(418),font(10),fitTextToWidth(entry.name,font(10),screenW*0.90))
+        for i,line in ipairs(wrapTextToWidth(entry.role,font(8),screenW*0.90,2)) do
+            renderText(lx(256),ly(445+(i-1)*15),font(8),line)
+        end
         renderText(lx(256),ly(522),font(8),'GREEN: ANSWER / RED: DECLINE')
     elseif self.screenMode == "home" then
         setTextAlignment(RenderText.ALIGN_LEFT)

@@ -195,7 +195,7 @@ function D:draw()
 end
 
 function D:getAdvisorForCall(id)
- local a=D.ADVISORS[id];return {name=a.name,role=a.role,portrait=self.modDirectory..'gui/advisors/'..a.portrait..'.dds'}
+ local a=D.ADVISORS[id];return {name=a.name,role=a.role}
 end
 
 function D:getMissedCallsCount()
