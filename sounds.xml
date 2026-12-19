@@ -5,7 +5,7 @@
         <pitch indoor="1.0" outdoor="1.0" />
         <lowpassGain indoor="1.0" outdoor="1.0" />
     </messageAlert>
-    <ringback file="sounds/ringback.wav" supportsReverb="false">
+    <ringback file="sounds/ringback.ogg" supportsReverb="false">
         <volume indoor="0.45" outdoor="0.45" />
         <pitch indoor="1.0" outdoor="1.0" />
     </ringback>
