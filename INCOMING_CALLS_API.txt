@@ -1,3 +1,6 @@
 Mobile Phone incoming calls API v6
 Local presentation API: mission.derwenPhoneAPI.registerCallProvider(sourceId, {isRelevant=function(token) return boolean end, onAnswer=function(token,finish) return boolean end}). offerIncomingCall(sourceId, sharedAdvisorId, token) returns accepted boolean. Busy/not-ready phones decline the offer; providers may retry. Tokens identify a reminder cycle, not a financial command. onAnswer opens the provider dialogue and calls finish("later") to defer one actual game day or finish("done") to acknowledge. RFF uses finish("book") to acknowledge then open the server-validated appointment process. Incoming calls do not authorize economic changes.
 Phone-local bounded 50-row history and ringtone settings are stored in derwenMobilePhoneSettings.xml in the user profile, scoped by save/server/map/farm. No callbacks are serialized. Records are revalidated through the current-session provider on callback. Missing providers and stale reminders cannot execute actions.
+
+Mod for Farming Simulator
+Derwen Modding Licence v1.0 applies to original Derwen material. See LICENSE.txt.

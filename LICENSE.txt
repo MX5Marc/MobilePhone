@@ -1,0 +1,50 @@
+Derwen Modding Licence v1.0
+Mod for Farming Simulator
+
+Copyright (c) Derwen Modding. All rights reserved except as set out below.
+
+Scope
+This licence covers only original material that Derwen Modding has the
+right to license in this mod and its accompanying documentation. It gives
+you a free, non-exclusive licence for the uses below.
+
+What you may do
+- Install and play the mod in Farming Simulator, keep backups and make
+  private edits for your own use.
+- Use the mod in multiplayer where supported, including putting a copy
+  on a server to run the game. Ask players to download their own copies
+  from an official source. This does not authorise a download mirror.
+- Share screenshots, streams, reviews and videos of your gameplay,
+  subject to the applicable GIANTS terms.
+- Link to the official download. A map may list the mod as a separate
+  dependency that players obtain themselves.
+
+What needs prior written permission from Derwen Modding
+- Sharing, distributing, re-uploading or mirroring the mod or its files,
+  even free of charge. This includes repacks, mod packs and server
+  download bundles.
+- Sharing or publishing edited versions, ports, translations, conversions
+  or derivatives. Permission for private edits does not cover sharing them.
+- Including any part of the mod in a map or another project, or extracting,
+  copying or reusing its scripts, code, models, textures, sounds, artwork,
+  configuration or documentation for that purpose.
+- Removing or obscuring credits, copyright notices or this licence.
+  Do not claim someone else's work as your own.
+
+Keep the mod free. Selling the mod, charging for access or otherwise
+exploiting it commercially requires prior written permission from Derwen
+Modding and all other necessary permissions, including those of GIANTS.
+
+Rights that remain in place
+This is an independent mod by Derwen Modding. GIANTS Software retains
+its rights in Farming Simulator. Other creators retain their rights in
+their contributions. Their separate licences, credits and permissions
+continue to apply. This licence does not limit any rights already granted
+to GIANTS, distribution platforms or others. It does not override GIANTS'
+terms, restrict independent work on similar ideas or limit rights and
+exceptions that applicable law does not allow us to exclude.
+
+For permission, contact Derwen Modding through an official mod page.
+Identify the mod, version, files and intended use. Credit alone does
+not replace permission.
+https://derwen-modding.itch.io/
