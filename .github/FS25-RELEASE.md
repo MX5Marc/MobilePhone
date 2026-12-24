@@ -1,0 +1,8 @@
+# Draft a Farming Simulator 25 release
+
+1. Merge the intended game files, updated modDesc.xml version and player guide into the release commit. Keep the four-part version and existing mod filename. Guides belong in docs/ with filenames ending in -Player-Guide.pdf.
+2. To check the build without creating a release, run **Actions → FS25 draft release → Run workflow** on the release branch. Alternatively run `python3 .github/scripts/fs25_release.py build` from a fresh checkout with Python 3.11 or newer. RFA also needs PowerShell 7. Local output goes into a new release-assets directory.
+3. Push one new tag in the form `v1.2.3.4` matching modDesc.xml, pointing at that commit. Push the tag before creating a release. The workflow validates, then creates an unpublished GitHub draft in this repository. It checks uploaded SHA-256 digests. Rerun the tag workflow after an interruption to add missing assets. Conflicting files and published releases are never replaced.
+4. Open Releases and review the draft. Check the hashes in the job log, test the attached ZIP with GIANTS Test Runner and in the game, and confirm compatibility and migration notes. Add a changelog and review guide accuracy before publishing manually. Visibility follows the repository. GitHub's automatic source archives are separate from the playable ZIP.
+
+The checks parse XML, inspect package contents and verify file integrity. They do not provide schema, gameplay or multiplayer certification. If a new asset type or loader is introduced, update the packager and test it before tagging. No game code or engine contracts change in this workflow.
