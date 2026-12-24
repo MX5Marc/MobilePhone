@@ -1,12 +1,14 @@
 # Derwen Mobile Phone 0.2.0.3
 
+[Illustrated player guide](docs/Derwen-Mobile-Phone-Player-Guide.pdf) · [Derwen Modding downloads](https://github.com/MX5Marc/Derwen-Modding-Downloads/releases)
+
 **Mod for Farming Simulator** · FS25 · PC
 
 An in-game mobile phone for messages from compatible mods.
 
 Read notifications through an old-school handset with a lit LCD and mouse controls. The phone provides a shared inbox for supported mods, so you can check the messages they send from one place.
 
-The game package is `FS25_DM_MobilePhone.zip`. Keep the ZIP intact in the Farming Simulator 25 mods folder.
+The game package is `FS25_DM_MobilePhone.zip`. Keep the ZIP intact in the Farming Simulator 25 mods folder. Keep the PDF outside the mods folder.
 
 ### Use and sharing
 
